@@ -11,6 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.className += ' js';</script>
 </head>
 <body>
 <div class="sample-note" role="note" aria-label="見本の切り替え"><div class="container"><span class="sample-note__label">見本</span><ul><li><a href="index.html" aria-current="page">トップ</a></li><li><a href="result-g.html">G案 一覧</a></li><li><a href="detail-g.html">G案 詳細</a></li><li><a href="result-a.html">A案 一覧</a></li><li><a href="detail-a.html">A案 詳細</a></li></ul><p class="sample-note__memo">応募用の見本です。施設名・所在地・最寄り駅・受入年齢・電話番号は現在のサイトの掲載内容、写真とロゴは現在のサイトで使われているものです。</p></div></div><a class="skip-link" href="#main">本文へ移動</a>
@@ -37,7 +38,7 @@
 <div class="hero__copy">
 <p class="hero__eyebrow">児童発達支援・放課後等デイサービスの施設検索</p>
 <h1 class="hero__title" id="hero-title"><span class="l1">はじめてでも、</span><span class="l2">安心して選べる。</span></h1>
-<p class="hero__lead">全国<strong>26,119件以上</strong>の発達支援施設から、<br>お子さまに合った場所をご紹介します。</p>
+<p class="hero__lead">全国<strong><span class="count" data-count="26119">26,119</span>件以上</strong>の発達支援施設から、<br>お子さまに合った場所をご紹介します。</p>
 </div>
 </div>
 </section>
@@ -76,7 +77,7 @@
 </section>
 
 <section class="sec container" aria-labelledby="pick-title">
-<div class="sec-head"><h2 class="sec-title" id="pick-title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 11l8-6.5 8 6.5"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-5h4v5"/></svg>おすすめの施設</h2><a class="more-link" href="result-g.html">もっと見る<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13.5 6.5L19 12l-5.5 5.5"/></svg></a></div>
+<div class="sec-head"><h2 class="sec-title" id="pick-title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 11l8-6.5 8 6.5"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-5h4v5"/></svg>おすすめの施設</h2><a class="more-link" href="result-g.html">もっと見る<svg class="i i--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13.5 6.5L19 12l-5.5 5.5"/></svg></a></div>
 <div class="fcards"><article class="fcard">
 <div class="fcard__visual fcard__visual--both" aria-hidden="true"><span class="fv-icons"><span class="fv-icon fv-icon--jidou"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="13" width="7.5" height="7" rx="1.5"/><rect x="13" y="13" width="7.5" height="7" rx="1.5"/><path d="M12 3.5l4.2 7H7.8z"/></svg></span><span class="fv-icon fv-icon--houday"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 9a5.5 4.5 0 0 1 11 0v10a1.5 1.5 0 0 1-1.5 1.5H8A1.5 1.5 0 0 1 6.5 19z"/><path d="M6.5 12.5h11M10.5 12.5v2.5h3v-2.5M9.5 5.5V4M14.5 5.5V4"/></svg></span></span><span class="fv-text"><b>千代田区</b><span>麹町駅 徒歩約2分</span></span></div>
 <button type="button" class="fav" data-toggle aria-pressed="false" aria-label="AIAI PLUS 麹町をお気に入りに追加"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19.5s-7.5-4.4-7.5-10A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 7.5 2.5c0 5.6-7.5 10-7.5 10z"/></svg></button>
@@ -85,7 +86,7 @@
 <p class="fcard__loc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-5.8-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>東京都 千代田区</p>
 <ul class="chips"><li class="chip chip--jidou"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="13" width="7.5" height="7" rx="1.5"/><rect x="13" y="13" width="7.5" height="7" rx="1.5"/><path d="M12 3.5l4.2 7H7.8z"/></svg>児童発達支援</li><li class="chip chip--houday"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 9a5.5 4.5 0 0 1 11 0v10a1.5 1.5 0 0 1-1.5 1.5H8A1.5 1.5 0 0 1 6.5 19z"/><path d="M6.5 12.5h11M10.5 12.5v2.5h3v-2.5M9.5 5.5V4M14.5 5.5V4"/></svg>放課後等デイサービス</li></ul>
 <ul class="meta-list"><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="3" width="12" height="13" rx="3"/><path d="M6 10h12M9 13h.01M15 13h.01M9 16l-2 4M15 16l2 4"/></svg><span><span class="visually-hidden">最寄り駅：</span>麹町駅から徒歩約2分</span></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20.5c0-3.9 3.1-7 7-7s7 3.1 7 7"/></svg><span>受入年齢：未就学児〜高校生</span></li></ul>
-<a class="btn btn--coral btn--sm fcard__more" href="detail-g.html">詳しく見る<span class="visually-hidden">（AIAI PLUS 麹町）</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13.5 6.5L19 12l-5.5 5.5"/></svg></a>
+<a class="btn btn--coral btn--sm fcard__more" href="detail-g.html">詳しく見る<span class="visually-hidden">（AIAI PLUS 麹町）</span><svg class="i i--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13.5 6.5L19 12l-5.5 5.5"/></svg></a>
 </div>
 </article>
 <article class="fcard">
@@ -96,7 +97,7 @@
 <p class="fcard__loc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-5.8-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>東京都 多摩市</p>
 <ul class="chips"><li class="chip chip--jidou"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="13" width="7.5" height="7" rx="1.5"/><rect x="13" y="13" width="7.5" height="7" rx="1.5"/><path d="M12 3.5l4.2 7H7.8z"/></svg>児童発達支援</li></ul>
 <ul class="meta-list"><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="3" width="12" height="13" rx="3"/><path d="M6 10h12M9 13h.01M15 13h.01M9 16l-2 4M15 16l2 4"/></svg><span><span class="visually-hidden">最寄り駅：</span>小田急永山駅から徒歩約15分</span></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span><span class="visually-hidden">時間：</span>09:30-16:30</span></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20.5c0-3.9 3.1-7 7-7s7 3.1 7 7"/></svg><span>受入年齢：未就学児</span></li></ul>
-<a class="btn btn--coral btn--sm fcard__more" href="https://www.h-park.jp/facility/1355000298/">詳しく見る<span class="visually-hidden">（+laugh）</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13.5 6.5L19 12l-5.5 5.5"/></svg></a>
+<a class="btn btn--coral btn--sm fcard__more" href="https://www.h-park.jp/facility/1355000298/">詳しく見る<span class="visually-hidden">（+laugh）</span><svg class="i i--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13.5 6.5L19 12l-5.5 5.5"/></svg></a>
 </div>
 </article>
 <article class="fcard">
@@ -107,14 +108,14 @@
 <p class="fcard__loc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-5.8-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>東京都 渋谷区</p>
 <ul class="chips"><li class="chip chip--houday"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 9a5.5 4.5 0 0 1 11 0v10a1.5 1.5 0 0 1-1.5 1.5H8A1.5 1.5 0 0 1 6.5 19z"/><path d="M6.5 12.5h11M10.5 12.5v2.5h3v-2.5M9.5 5.5V4M14.5 5.5V4"/></svg>放課後等デイサービス</li></ul>
 <ul class="meta-list"><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="3" width="12" height="13" rx="3"/><path d="M6 10h12M9 13h.01M15 13h.01M9 16l-2 4M15 16l2 4"/></svg><span><span class="visually-hidden">最寄り駅：</span>幡ヶ谷駅から徒歩約9分</span></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span><span class="visually-hidden">時間：</span>16:00-18:00</span></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20.5c0-3.9 3.1-7 7-7s7 3.1 7 7"/></svg><span>受入年齢：小学生〜高校生</span></li></ul>
-<a class="btn btn--coral btn--sm fcard__more" href="https://www.h-park.jp/facility/1351300163/">詳しく見る<span class="visually-hidden">（Art&Music 豆庭 Mame-Niwa）</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13.5 6.5L19 12l-5.5 5.5"/></svg></a>
+<a class="btn btn--coral btn--sm fcard__more" href="https://www.h-park.jp/facility/1351300163/">詳しく見る<span class="visually-hidden">（Art&Music 豆庭 Mame-Niwa）</span><svg class="i i--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13.5 6.5L19 12l-5.5 5.5"/></svg></a>
 </div>
 </article>
 </div>
 </section>
 
 <section class="sec container" aria-labelledby="col-title">
-<div class="sec-head"><h2 class="sec-title" id="col-title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 5.5c3-1.2 5.8-1 8.5 1 2.7-2 5.5-2.2 8.5-1v13c-3-1.2-5.8-1-8.5 1-2.7-2-5.5-2.2-8.5-1z"/><path d="M12 6.5v13"/></svg>お役立ちコラム</h2><a class="more-link" href="https://www.h-park.jp/column/">コラム一覧を見る<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13.5 6.5L19 12l-5.5 5.5"/></svg></a></div>
+<div class="sec-head"><h2 class="sec-title" id="col-title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 5.5c3-1.2 5.8-1 8.5 1 2.7-2 5.5-2.2 8.5-1v13c-3-1.2-5.8-1-8.5 1-2.7-2-5.5-2.2-8.5-1z"/><path d="M12 6.5v13"/></svg>お役立ちコラム</h2><a class="more-link" href="https://www.h-park.jp/column/">コラム一覧を見る<svg class="i i--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13.5 6.5L19 12l-5.5 5.5"/></svg></a></div>
 <ul class="ccards"><li><a class="ccard" href="https://www.h-park.jp/column/column-tagai/">
 <div class="ccard__img"><img src="img/col-tagai.jpg" alt="" width="300" height="200" loading="lazy"><span class="ccard__cat cat--green">人間関係・社会性</span></div>
 <div class="ccard__body"><span class="ccard__cat cat--green">人間関係・社会性</span><h3 class="ccard__title"><span class="ccard__main">叩く・噛む・手が出る（他害）</span><span class="ccard__subt">理由の読み解きと家庭の対応</span></h3>
@@ -153,7 +154,7 @@
 <h2 class="cta-band__title" id="cta-title">うちの子ぴったりマッチング</h2>
 <p class="cta-band__lead">全3問・約1分で、合いそうな施設をご提案</p>
 <div class="cta-band__btns">
-<a class="btn btn--coral" href="https://www.h-park.jp/diagnosis/">無料でマッチングをはじめる<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13.5 6.5L19 12l-5.5 5.5"/></svg></a>
+<a class="btn btn--coral" href="https://www.h-park.jp/diagnosis/">無料でマッチングをはじめる<svg class="i i--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13.5 6.5L19 12l-5.5 5.5"/></svg></a>
 <a class="btn btn--outline" href="result-g.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>施設を探す</a>
 </div>
 </div>
@@ -161,7 +162,7 @@
 </div>
 </section>
 
-<div class="biz-strip"><div class="container"><a href="https://www.h-park.jp/for-facilities/"><span class="biz-strip__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3.5" width="14" height="17" rx="1"/><path d="M9 7.5h2M13 7.5h2M9 11h2M13 11h2M9 14.5h2M13 14.5h2M10.5 20.5v-2.5h3v2.5"/></svg></span><b>施設運営者の方へ</b><span class="t">ブロッサム発達パークへの掲載について</span><span class="go">詳しく見る<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13.5 6.5L19 12l-5.5 5.5"/></svg></span></a></div></div>
+<div class="biz-strip"><div class="container"><a href="https://www.h-park.jp/for-facilities/"><span class="biz-strip__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3.5" width="14" height="17" rx="1"/><path d="M9 7.5h2M13 7.5h2M9 11h2M13 11h2M9 14.5h2M13 14.5h2M10.5 20.5v-2.5h3v2.5"/></svg></span><b>施設運営者の方へ</b><span class="t">ブロッサム発達パークへの掲載について</span><span class="go">詳しく見る<svg class="i i--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13.5 6.5L19 12l-5.5 5.5"/></svg></span></a></div></div>
 </main>
 <footer class="site-footer">
 <div class="container">

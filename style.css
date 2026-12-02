@@ -824,3 +824,53 @@ svg.i { width: 1.25em; height: 1.25em; flex: none; fill: none; stroke: currentCo
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
 .attr dd a[href^="tel:"], .info-table td a[href^="tel:"] { display: inline-block; padding: 6px 0; margin: -6px 0; }
+
+/* ---------- 動き(少なく、落ち着いて) ----------
+   - 初期状態を隠すのは「JSが html に .js を付けた」かつ「動きを減らす設定でない」ときだけ。
+     JSが無い・動きを減らす設定では、最初から完成形で表示される。
+   - 動かすのは transform と opacity だけ(レイアウトをずらさない)。 */
+.count { display: inline-block; text-align: right; font-variant-numeric: tabular-nums; }
+.btn { transition: background-color .15s, box-shadow .15s, transform .15s; }
+svg.i--arrow { transition: transform .2s; }
+.fcard, .ccard, .gcard, .acard { transition: border-color .2s, box-shadow .2s; }
+
+/* 4. ホバー(マウスなど) */
+@media (hover: hover) {
+  .btn--coral:not([aria-disabled="true"]):hover,
+  .btn--blue:not([aria-disabled="true"]):hover { transform: translateY(-2px); box-shadow: 0 6px 14px rgba(28, 51, 83, .2); }
+  a:hover svg.i--arrow { transform: translateX(4px); }
+  .fcard:hover, .ccard:hover, .gcard:hover, .acard:not(.is-checked):hover { border-color: #AFC3DA; box-shadow: var(--shadow-md); }
+}
+a:focus-visible svg.i--arrow { transform: translateX(4px); }
+/* 4. 押下(タッチ端末) */
+@media (hover: none) {
+  .btn:not([aria-disabled="true"]):active, .ccard:active, .theme:active .theme__pill, .fav:active, .keep:active { transform: scale(.98); }
+  .ccard { transition: transform .1s, border-color .2s, box-shadow .2s; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* 1. スプリットテキスト(ヒーロー見出し・読み込み時に1回) */
+  .js .hero__title:not(.is-play) { opacity: 0; animation: mv-show 0s 1.2s forwards; } /* JSが止まっても1.2秒で必ず表示 */
+  .hero__title.is-play .ch { display: inline-block; animation: mv-ch .42s cubic-bezier(.2, .7, .3, 1) both; animation-delay: calc(var(--i) * 40ms); }
+
+  /* 3. フェードアップ+スタッガー(画面に入ったら1回) */
+  .js .rv { opacity: 0; transform: translateY(16px); transition: opacity .5s ease, transform .5s cubic-bezier(.2, .7, .3, 1); transition-delay: var(--d, 0ms); }
+  .js .rv--s { transform: translateY(8px); transition-duration: .3s; }
+  .js .rv--q { transition-duration: .2s; }
+  .js .rv.is-in { opacity: 1; transform: none; }
+
+  /* 5. ヒーローの装飾(ごくゆっくり・数px/数度。スマホでは花1つだけ) */
+}
+@keyframes mv-show { to { opacity: 1; } }
+@keyframes mv-ch { from { opacity: 0; transform: translateY(.45em); } }
+@keyframes mv-sway { 0%, 100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-3px) rotate(3deg); } }
+@keyframes mv-sway-leaf { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(2deg) translateY(2px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  /* 4は色の変化だけ残す(浮き上がり・矢印・縮みは止める) */
+  .btn:hover, .btn:active, a:hover svg.i--arrow, a:focus-visible svg.i--arrow,
+  .ccard:active, .theme:hover .theme__pill, .theme:active .theme__pill, .fav:active, .keep:active { transform: none !important; }
+}
+@media print {
+  .js .rv, .js .hero__title { opacity: 1 !important; transform: none !important; }
+}
