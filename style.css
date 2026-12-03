@@ -850,8 +850,6 @@ a:focus-visible svg.i--arrow { transform: translateX(4px); }
 
 @media (prefers-reduced-motion: no-preference) {
   /* 1. スプリットテキスト(ヒーロー見出し・読み込み時に1回) */
-  .js .hero__title:not(.is-play) { opacity: 0; animation: mv-show 0s 1.2s forwards; } /* JSが止まっても1.2秒で必ず表示 */
-  .hero__title.is-play .ch { display: inline-block; animation: mv-ch .42s cubic-bezier(.2, .7, .3, 1) both; animation-delay: calc(var(--i) * 40ms); }
 
   /* 3. フェードアップ+スタッガー(画面に入ったら1回) */
   .js .rv { opacity: 0; transform: translateY(16px); transition: opacity .5s ease, transform .5s cubic-bezier(.2, .7, .3, 1); transition-delay: var(--d, 0ms); }

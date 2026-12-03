@@ -116,33 +116,6 @@
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var hasIO = 'IntersectionObserver' in window;
 
-  /* 1. スプリットテキスト: 読み上げは親の aria-label で1文として伝え、1字ごとの span は aria-hidden */
-  var title = document.querySelector('.hero__title');
-  if (title && !reduce) {
-    var n = 0;
-    title.setAttribute('aria-label', title.textContent);
-    title.querySelectorAll('.l1, .l2').forEach(function (line) {
-      var chars = Array.from(line.textContent);
-      line.textContent = '';
-      chars.forEach(function (c) {
-        // 句読点は直前の字と同じ span に入れて、行頭に来ないようにする
-        if (/[、。]/.test(c) && line.lastChild) { line.lastChild.textContent += c; return; }
-        var sp = document.createElement('span');
-        sp.className = 'ch';
-        sp.setAttribute('aria-hidden', 'true');
-        sp.style.setProperty('--i', n++);
-        sp.textContent = c;
-        line.appendChild(sp);
-      });
-    });
-    title.classList.add('is-split');
-    // 文字の形が途中で変わらないよう、Webフォントの読み込みを待ってから再生(待つのは最長0.6秒)
-    var played = false;
-    var play = function () { if (!played) { played = true; title.classList.add('is-play'); } };
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(play);
-    else play();
-    setTimeout(play, 600);
-  }
 
   /* 2. カウントアップ: 読み上げ用に最終値を別に置き、数える数字は aria-hidden。
      幅は最終値の幅で固定する(見えない複製で測り、Webフォントの読み込み後に測り直す) */
